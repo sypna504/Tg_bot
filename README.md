@@ -11,9 +11,8 @@ Telegram-бот на Python для получения полезной инфо�
 
 ## Tech Stack
 
-- **Python**
-- **asyncio**
-- **aiohttp**
-- **requests**
-- **BeautifulSoup**
-- **Telegram Bot API**
+- **Language:** Python
+- **Async:** asyncio, aiohttp
+- **HTTP:** requests
+- **Parsing:** BeautifulSoup
+- **API Integration:** Telegram Bot API, News API, Weather API
